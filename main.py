@@ -15,7 +15,7 @@ Steps:
 3. Add aromatics, spices, coconut water, grated galangal and chicken. Simmer covered, low, 18 min, turning once, until tender.
 4. Lift chicken out; fry sauce and crumbs on low 4 min until dry, deep gold.
 5. Heat oil to 175°C; fry chicken 6 min until crisp, dark gold. Fry crumbs 1 min.
-6. Serve over rice with sambal terasi, cucumber, lime. Shattering skin, juicy flesh, all turmeric, lemongrass, toasted galangal.
+6. Serve over rice with sambal terasi, cucumber, lime. Shattering skin, juicy meat, all turmeric, lemongrass, toasted galangal.
 """
 
 assert 1 <= len(TEXT) <= 1000, len(TEXT)
